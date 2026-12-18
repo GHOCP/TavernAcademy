@@ -1,0 +1,83 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Tavern Academy • Battlegrounds</title>
+<link rel="stylesheet" href="lab.css">
+<header><b><em>◈</em> Tavern Academy</b><nav></nav>
+<div class="row tools"><input type="search" id="global" placeholder="Search all · 搜索" aria-label="Search Tavern Academy"></div></header><div id="results" hidden></div>
+<main></main>
+<footer><div id="status"></div>Solo pool flags from <a href="https://hearthstonejson.com/">HearthstoneJSON</a> · Includes special tiers. Lobby restrictions and server-side changes may differ. <button onclick="sync()">Refresh cardpool</button></footer>
+<script src="features.js"></script><script src="catalog.js"></script><script src="wiki.js"></script><script src="pool.js"></script><script src="snapshot.js"></script><script>
+const $=s=>document.querySelector(s), main=$('main'), esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+let data=snapshot,page=0,tier=0,q='',race='',kind=0
+const native=window.webkit?.messageHandlers?.refresh
+
+function checkAge(){if(Date.now()-Date.parse(data.date)>86400000)sync()}
+function restore(saved){if(saved.heroes?.length&&saved.date>data.date&&saved.cards.some(c=>c.gold!=null)){data=saved;show(page);stamp('Cached pool')}checkAge()}
+function update(raw){let cards=pool(raw),heroes=heroPool(raw);if(!heroes.length||cards.length<50||!cards.some(c=>c.gold!=null))throw Error()
+data={date:new Date().toISOString(),cards,heroes};show(page);stamp('Pool updated');return data}
+function stamp(msg){$('#status').textContent='●  '+data.cards.filter(c=>c.gold==null).length+' minions · '+data.cards.filter(c=>c.gold!=null).length+' Tavern spells · '+data.heroes.length+' heroes · Checked '+new Date(data.date).toLocaleString()+' · '+msg}
+async function sync(){
+stamp('Checking latest build…')
+if(native)return native.postMessage('pool')
+try{let res=await fetch('https://api.hearthstonejson.com/v1/latest/enUS/cards.json',{signal:AbortSignal.timeout(25000)})
+update(await res.json())}catch{stamp('Refresh failed · Using saved data')}}
+function show(i){
+page=i
+$('#global').value=''
+$('#results').hidden=true
+main.hidden=false
+
+document.querySelectorAll('nav button').forEach((b,j)=>b.classList.toggle('on',i===order[j]))
+window.scrollTo(0,0)
+if(i===2)return notebookPage()
+if(i===3||i>=5)return lab(i)
+if(i)return library(i)
+main.innerHTML=`<div class="filters">
+ <div class="row"><h1>Explorer</h1><div id="kinds"></div>
+ <input type="search" id="query" aria-label="Search within Explorer">
+ <button onclick="kind=tier=0;q=race='';sortKey='';show(0)">Reset</button></div>
+ <div id="types" class="row"></div>
+ <div id="bars" aria-label="Filter by Tavern Tier"></div>
+ <div class="row totals"><b id="count"></b><div id="head"></div></div></div><div id="list" class="gallery"></div>`
+$('#query').value=q
+$('#query').oninput=e=>{q=e.target.value;filterCards()};filterCards()}
+let sortKey='', direction=1
+function sortBy(key){
+ direction=sortKey===key?-direction:1
+ sortKey=key
+ filterCards()
+}
+function ordered(rows,columns){
+ $('#head').innerHTML='<div class="sortRow">Sort by '+columns.map(([key,label])=>
+  `<button onclick="sortBy('${key}')" class="${sortKey===key?'active':''}">${label} ${sortKey===key?(direction===1?'↑':'↓'):'↕'}</button>`).join('')+'</div>'
+ const value=columns.find(([key])=>key&&key===sortKey)?.[2]
+ if(value)rows.sort((a,b)=>{
+  const x=value(a),y=value(b)
+  return direction*(typeof x==='number'?x-y:x.localeCompare(y))||a.name.localeCompare(b.name)
+ })
+ return rows
+}
+function filterCards(){
+window.scrollTo(0,0)
+$('#kinds').innerHTML=['Minions + spells','Minions','Spells','Heroes'].map((k,i)=>`<button class="${i===kind?'on':''}" onclick="kind=${i};sortKey='';tier=0;q=document.getElementById('query').value='';race='';filterCards()">${k}</button>`).join('')
+$('#types').hidden=kind>=2
+$('#bars').hidden=kind===3
+$('#query').placeholder=kind===3?'Search heroes, powers or skins':'Search names or effects'
+if(kind===3)return renderHeroes()
+const tags=['',...new Set(data.cards.filter(c=>c.gold==null).flatMap(c=>c.r).sort())]
+$('#types').innerHTML=tags.map(t=>'<button aria-pressed="'+(race===t)+'" class="'+(race===t?'on':'')+'">'+esc(t||'Any type')+'</button>').join('')
+document.querySelectorAll('#types button').forEach((b,i)=>b.onclick=()=>{race=race===tags[i]?'':tags[i];filterCards()})
+
+let rows=data.cards.filter(c=>(kind===0||(kind===2)===(c.gold!=null))&&(!race||c.r.includes(race))&&(c.name+' '+c.body).toLowerCase().includes(q.trim().toLowerCase()))
+let counts=Array.from({length:7},(_,i)=>rows.filter(c=>c.t===i+1).length)
+$('#bars').innerHTML=counts.map((n,i)=>`<button class="${tier===i+1?'on':''}" onclick="tier=tier===${i+1}?0:${i+1};filterCards()">T${i+1}　<b>${n}</b><i style="width:${100*n/Math.max(1,...counts)}%;height:3px"></i></button>`).join('')
+if(tier)rows=rows.filter(c=>c.t===tier)
+$('#count').textContent=rows.length+' results'+(tier?' · Tier '+tier:'')
+ordered(rows,[['tier','Tier',c=>c.t],['name','Card',c=>c.name],['tribe','Type',c=>c.r.join('/')],['attack','Atk / Gold',c=>c.gold??c.a],['hp','HP',c=>c.h??-1]])
+ $('#list').innerHTML=rows.map(c=>portraitCard(c)).join('')||'<p>Try another tier or clear the filters.</p>'}
+function panel(title,body){return '<section><h2>'+esc(title)+'</h2>'+body+'</section>'}
+function library(i){
+main.innerHTML=i===1?'<h1>Battlegrounds Wiki</h1>'+tutorial():'<h1>News</h1>'+patchNews()
+if(i===1)drawTerms()
+}
+</script><script src="changes.js"></script><script src="art.js"></script><script src="digest.js"></script><script src="study.js"></script><script src="notebook.js"></script><script src="lab.js"></script><script>
+</script><script src="viewer.js"></script><script>show(5);stamp('Bundled pool');if(!native)checkAge()
+</script>

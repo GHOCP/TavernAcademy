@@ -1,0 +1,998 @@
+{
+  "A. F. Kay": {
+    "opening": "Take a Tier 4 payoff and use the Tier 3 pick to make it work immediately.",
+    "timing": "Compare the two free bodies with the next opponent before spending your first active turn leveling.",
+    "builds": [
+      "Dragons · Combat buffs / 巨龙战斗成长",
+      "Mechs · Shield resets / 偏折圣盾"
+    ]
+  },
+  "Al'Akir": {
+    "opening": "Put Bonker or Blade Collector first to use both swings.",
+    "timing": "The first attacker also gains Taunt. Check the adjacent slot for cleave before placing a support there.",
+    "builds": [
+      "Quilboar · Rally / 野猪人集结",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Alexstrasza": {
+    "opening": "Build enough tempo to reach Tier 4 with one Gold left for a Dragon.",
+    "timing": "Let the first two Discovers decide between combat buffs and end-of-turn growth.",
+    "builds": [
+      "Dragons · Combat buffs / 巨龙战斗成长",
+      "Dragons · End of turn / 虚空幼龙"
+    ]
+  },
+  "Ambassador Faelin": {
+    "opening": "Choose a Tier 6 payoff first, then a Tier 4 bridge and a Tier 2 fighter.",
+    "timing": "Count the free minion waiting at the next tier when pricing an upgrade.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Beasts · Goldrinn / 白狼鹦鹉"
+    ]
+  },
+  "Aranna Starseeker": {
+    "opening": "Use cheap summons to generate more friendly attacks in the opening fights.",
+    "timing": "After the unlock, claim the free minion before buying a cheap cycling piece.",
+    "builds": [
+      "Beasts · Summons / 野兽召唤",
+      "Undead · Attack waves / 亡灵攻击流"
+    ]
+  },
+  "Arch-Villain Rafaam": {
+    "opening": "Reserve one Gold when an early trade is likely. Target an exposed Taunt with enough Attack to kill it.",
+    "timing": "Leave hand space before combat and sell a low-value copy to fund the next level.",
+    "builds": [
+      "Beasts · Summons / 野兽召唤",
+      "Undead · Attack waves / 亡灵攻击流"
+    ]
+  },
+  "Artanis": {
+    "opening": "Choose a Protoss reward that complements a board you can build without it.",
+    "timing": "Cheap useful spells advance the buy count. Avoid rolling solely for low prices.",
+    "builds": [
+      "Mechs · Shield resets / 偏折圣盾",
+      "Magnetic · Value / 机械磁力"
+    ]
+  },
+  "Bru'kan": {
+    "opening": "Choose the element after arranging the board. Check which positions the effect will touch.",
+    "timing": "Reconsider the element each fight when opposing shields or Taunts change.",
+    "builds": [
+      "Pirates · Bounties / 悬赏海盗",
+      "Beasts · Summons / 野兽召唤"
+    ]
+  },
+  "Buttons": {
+    "opening": "Keep strong independent fighters through turn seven.",
+    "timing": "Look at your turn-eight Trinket prices before committing Gold to an upgrade.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Quilboar · Rally / 野猪人集结"
+    ]
+  },
+  "C'Thun": {
+    "opening": "Retain shielded or multi-attack bodies to make random end-of-turn buffs matter.",
+    "timing": "Sell expendable bodies before the turn ends if concentrating buffs outweighs losing a fighter.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Mechs · Shield resets / 偏折圣盾"
+    ]
+  },
+  "Cap'n Hoggarr": {
+    "opening": "Buy useful Pirates before spending on refreshes. Budget the refund after each buy.",
+    "timing": "Keep enough Gold up front to buy the next Pirate even when planning a sale.",
+    "builds": [
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Captain Eudora": {
+    "opening": "Plan four digs around spare Gold and mark the turn of the last dig.",
+    "timing": "Compare leveling before playing the Golden minion with the cost of leaving the board weak.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Menagerie · End of turn / 多面乐师混合流"
+    ]
+  },
+  "Captain Hooktusk": {
+    "opening": "Use a spent Battlecry or token as the removal target.",
+    "timing": "Check the lower tier for useful options before sacrificing a permanent buff recipient.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Murlocs · Hand scaling / 手牌鱼人"
+    ]
+  },
+  "Cariel Roame": {
+    "opening": "Play long-term fighters before activating. Pick improvements for the number of targets you can keep.",
+    "timing": "A wider buff pays off only when the recipients remain in play.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Mechs · Shield resets / 偏折圣盾"
+    ]
+  },
+  "Chenvaala": {
+    "opening": "Play Sellemental and its token to advance the three-play counter.",
+    "timing": "Check the new upgrade price after the third play before buying another Elemental.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Cho": {
+    "opening": "Tell Gall which pairs you hold. Coordinate the first Golden play with both Tavern tiers.",
+    "timing": "Keep hand space on both sides and check the remaining shared rewards.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Murlocs · Hand scaling / 手牌鱼人"
+    ]
+  },
+  "Cookie the Cook": {
+    "opening": "Put minions of types you actually want into the pot. Track the third addition.",
+    "timing": "Avoid adding an unwanted type just because the current shop looks weak.",
+    "builds": [
+      "Beasts · Summons / 野兽召唤",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Dancin' Deryl": {
+    "opening": "Play a keeper before cycling bodies with hats.",
+    "timing": "Sell temporary minions while the likely hat recipients are permanent attackers.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Menagerie · End of turn / 多面乐师混合流"
+    ]
+  },
+  "Death Speaker Blackthorn": {
+    "opening": "Use the first Gems to protect an attacker that needs to survive two trades.",
+    "timing": "After upgrading Gems, budget a second activation before refreshing.",
+    "builds": [
+      "Quilboar · Rally / 野猪人集结",
+      "Quilboar · End of turn / 回合结束宝石"
+    ]
+  },
+  "Deathwing": {
+    "opening": "Buy summons whose extra bodies can trade with the added Attack.",
+    "timing": "Enemy minions gain Attack too. Check whether a fragile Taunt still survives.",
+    "builds": [
+      "Undead · Attack waves / 亡灵攻击流",
+      "Beasts · Summons / 野兽召唤"
+    ]
+  },
+  "Dinotamer Brann": {
+    "opening": "Pick Battlecries that return cards or immediate stats while working toward Brann.",
+    "timing": "Leave room for the reward and save a useful Battlecry for after Brann arrives.",
+    "builds": [
+      "Murlocs · Hand scaling / 手牌鱼人",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Doctor Holli'dae": {
+    "opening": "Turn a spare Gold into a spell when you have a useful cast trigger.",
+    "timing": "Check targets before spending. A random spell cannot guarantee a specific combat buff.",
+    "builds": [
+      "Elementals · Tavern scaling / 元素酒馆成长",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Drek'Thar": {
+    "opening": "By turn seven, give a useful attacker such as Blade Collector the highest Attack.",
+    "timing": "Arrange a small opener to free a slot. Avoid ties with expendable attackers.",
+    "builds": [
+      "Pirates · Bounties / 悬赏海盗",
+      "Mechs · Shield resets / 偏折圣盾"
+    ]
+  },
+  "Drest'agath": {
+    "opening": "Keep one cheap expendable card for the next discard.",
+    "timing": "Set up discard payoffs before using the power and protect the card needed for your transition.",
+    "builds": [
+      "Aberrations · Discard / 畸变怪弃牌"
+    ]
+  },
+  "E.T.C., Band Manager": {
+    "opening": "At Tier 2 compare each Buddy with the strongest regular purchase you can make for three Gold.",
+    "timing": "Prefer an immediately active Buddy if the alternative needs multiple missing pieces.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Beasts · Summons / 野兽召唤"
+    ]
+  },
+  "Edwin VanCleef": {
+    "opening": "Make useful purchases first, then check the improved buff before spending the last Gold.",
+    "timing": "Put the buff on a keeper that can turn extra Health into another attack.",
+    "builds": [
+      "Pirates · Bounties / 悬赏海盗",
+      "Elementals · Ballers / 卖球元素"
+    ]
+  },
+  "Elise Starseeker": {
+    "opening": "Use the early cheap Discover at a tier with several useful targets.",
+    "timing": "Check the rising cost before repeating. A direct purchase may now be cheaper.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Enhance-o Mechano": {
+    "opening": "Inspect the granted keywords after each refresh. Prioritize effects that change the next trade.",
+    "timing": "Check whether a new Taunt exposes a valuable neighbor before purchasing.",
+    "builds": [
+      "Quilboar · End of turn / 回合结束宝石",
+      "Mechs · Shield resets / 偏折圣盾"
+    ]
+  },
+  "Eternus": {
+    "opening": "Choose a Major Timewarp payoff that can still work after the spending lock expires.",
+    "timing": "Track the unlock counter and buy enough immediate strength to reach it.",
+    "builds": [
+      "Pirates · Bounties / 悬赏海盗",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Exarch Othaar": {
+    "opening": "From turn three, activate before buying the first Tavern spell.",
+    "timing": "Use the discount on a useful spell while preserving Gold for your next minion.",
+    "builds": [
+      "Elementals · Tavern scaling / 元素酒馆成长",
+      "Dragons · Combat buffs / 巨龙战斗成长"
+    ]
+  },
+  "Farseer Nobundo": {
+    "opening": "Cast the spell you want to copy last. Check the accumulated discount.",
+    "timing": "Copy Arcane Absorption before another spell replaces it and keep a worthwhile shop target.",
+    "builds": [
+      "Elementals · Tavern scaling / 元素酒馆成长",
+      "Undead · Overflow / 亡灵溢出"
+    ]
+  },
+  "Flobbidinous Floop": {
+    "opening": "Ask your partner which high-tier minion the transformation can hit.",
+    "timing": "Target a spent Battlecry. Check for a tie at your partner’s highest tier.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Beasts · Goldrinn / 白狼鹦鹉"
+    ]
+  },
+  "Forest Lord Cenarius": {
+    "opening": "Buy extra maximum Gold when the board can survive a missed recruit.",
+    "timing": "Count how many future turns remain to recover the three Gold before investing again.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Forest Warden Omu": {
+    "opening": "Calculate your post-level Gold including the two-Gold refund.",
+    "timing": "Level when the refund reaches an actual purchase. Two Gold alone will not buy a standard minion.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Fungalmancer Flurgl": {
+    "opening": "Cycle token generators and track the fifth sale.",
+    "timing": "Make hand space before selling and keep Bream Counter in hand while playing the new Murloc.",
+    "builds": [
+      "Murlocs · Hand scaling / 手牌鱼人",
+      "Elementals · Ballers / 卖球元素"
+    ]
+  },
+  "Galakrond": {
+    "opening": "Transform a weak shop minion and inspect the higher-tier choices.",
+    "timing": "Freeze a promising upgrade only if losing fresh offers is worth the next transformation.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Galewing": {
+    "opening": "Match the flight reward to the turn you plan to level.",
+    "timing": "Take a shorter flight if you need a payout before a dangerous fight.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Dragons · End of turn / 虚空幼龙"
+    ]
+  },
+  "Gall": {
+    "opening": "Share your pairs with Cho and ask which tier they want to Discover from.",
+    "timing": "Coordinate the Golden play before either partner fills their hand.",
+    "builds": [
+      "Murlocs · Hand scaling / 手牌鱼人",
+      "Menagerie · End of turn / 多面乐师混合流"
+    ]
+  },
+  "Genn, Worgen King": {
+    "opening": "Keep the first three turns flexible with economy and standalone bodies.",
+    "timing": "On turn four compare the two replacement powers against your current board and available Gold.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Elementals · Ballers / 卖球元素"
+    ]
+  },
+  "George the Fallen": {
+    "opening": "Shield a cleave or Rally attacker before investing in a support.",
+    "timing": "Check for an opposing shield breaker. A small opener can waste your best shield.",
+    "builds": [
+      "Pirates · Bounties / 悬赏海盗",
+      "Quilboar · Rally / 野猪人集结"
+    ]
+  },
+  "Greybough": {
+    "opening": "Use Deathrattles that produce fresh bodies and make space for the Taunts.",
+    "timing": "Stagger the waves so a full board does not cancel the second summon.",
+    "builds": [
+      "Beasts · Summons / 野兽召唤",
+      "Undead · Attack waves / 亡灵攻击流"
+    ]
+  },
+  "Guff Runetotem": {
+    "opening": "Track remaining tier points before choosing between two useful buys.",
+    "timing": "If the reward is close, plan the next level around the purchase that crosses the threshold.",
+    "builds": [
+      "Elementals · Tavern scaling / 元素酒馆成长",
+      "Dragons · End of turn / 虚空幼龙"
+    ]
+  },
+  "Heistbaron Togwaggle": {
+    "opening": "Wait for a discounted steal with multiple cards you can use or sell.",
+    "timing": "Count hand slots before stealing and budget time to play the whole shop.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Illidan Stormrage": {
+    "opening": "Put a priority Rally attacker on an edge and a second useful attacker opposite it.",
+    "timing": "Check the leftmost Deathrattle before sending Macaw in from the edge.",
+    "builds": [
+      "Quilboar · Rally / 野猪人集结",
+      "Beasts · Goldrinn / 白狼鹦鹉"
+    ]
+  },
+  "Infinite Toki": {
+    "opening": "Reserve one Gold for the refresh and three more for a higher-tier hit.",
+    "timing": "Buy anything essential first. The power replaces the current shop.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Inge, the Iron Hymn": {
+    "opening": "Use both buffs after deciding whether to level. Target shields on Attack turns.",
+    "timing": "On Health turns protect a unit that needs to survive a second swing.",
+    "builds": [
+      "Mechs · Shield resets / 偏折圣盾",
+      "Quilboar · Rally / 野猪人集结"
+    ]
+  },
+  "Ini Stormcoil": {
+    "opening": "Use tokens and Reborn bodies to advance the death counter.",
+    "timing": "Leave hand space for the random Mech and check whether it can attach before selling it.",
+    "builds": [
+      "Mechs · Shield resets / 偏折圣盾",
+      "Magnetic · Value / 机械磁力"
+    ]
+  },
+  "Jandice Barov": {
+    "opening": "Swap a spent non-Golden Battlecry into the Tavern for a chance to buy it back.",
+    "timing": "Buy desirable shop minions before swapping if you need control over the replacement.",
+    "builds": [
+      "Murlocs · Hand scaling / 手牌鱼人",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Jim Raynor": {
+    "opening": "Check the upgrade offered after a refresh before spending on another roll.",
+    "timing": "Compare a Battlecruiser improvement with a second body that can fight now.",
+    "builds": [
+      "Mechs · Shield resets / 偏折圣盾",
+      "Magnetic · Value / 机械磁力"
+    ]
+  },
+  "Kael'thas Sunstrider": {
+    "opening": "Plan around the third minion purchase. A Coin can close a one-Gold gap.",
+    "timing": "Keep the Coin for a level-and-buy turn if spending it now only funds a speculative refresh.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Murlocs · Hand scaling / 手牌鱼人"
+    ]
+  },
+  "Kerrigan, Queen of Blades": {
+    "opening": "Use the Larva for early tempo while the Zerg unlock gets cheaper.",
+    "timing": "Compare the next Zerg benefit with a normal upgrade before spending scarce early Gold.",
+    "builds": [
+      "Beasts · Summons / 野兽召唤",
+      "Menagerie · End of turn / 多面乐师混合流"
+    ]
+  },
+  "King Mukla": {
+    "opening": "Put Bananas on permanent attackers. Cast after establishing spell payoffs.",
+    "timing": "Other players also get a Banana. Recheck close trades against recently buffed targets.",
+    "builds": [
+      "Dragons · Combat buffs / 巨龙战斗成长",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Kith'ix": {
+    "opening": "Make two hand slots and compare both minions before playing either.",
+    "timing": "Deploy a discard payoff first if possible. The second choice disappears when the first is played.",
+    "builds": [
+      "Aberrations · Discard / 畸变怪弃牌",
+      "Murlocs · Hand scaling / 手牌鱼人"
+    ]
+  },
+  "Kurtrus Ashfallen": {
+    "opening": "Plan a three-minion turn when all three purchases have value.",
+    "timing": "Avoid buying a weak third unit solely for a random copy. Leave room for the reward.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Lady Vashj": {
+    "opening": "Inspect the free Spellcraft before making purchases.",
+    "timing": "Use temporary buffs to protect a key attack this combat and check which effects expire.",
+    "builds": [
+      "Dragons · Combat buffs / 巨龙战斗成长",
+      "Mechs · Shield resets / 偏折圣盾"
+    ]
+  },
+  "Lich Baz'hial": {
+    "opening": "Use the steal for a high-value card that ordinary Gold cannot reach.",
+    "timing": "Check Health and any active rewind before accepting another two damage.",
+    "builds": [
+      "Demons · Self-damage / 恶魔自伤",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Loh, the Living Legend": {
+    "opening": "Prioritize attackers that can swing more than once or generate more attackers.",
+    "timing": "Watch the counter before combat and leave room for the Triple Reward.",
+    "builds": [
+      "Beasts · Summons / 野兽召唤",
+      "Quilboar · Rally / 野猪人集结"
+    ]
+  },
+  "Lord Barov": {
+    "opening": "Compare board size, recent damage and leveling before betting spare Gold.",
+    "timing": "Do not budget the three Coins until the result is known.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Elementals · Ballers / 卖球元素"
+    ]
+  },
+  "Lord Jaraxxus": {
+    "opening": "Invest in immediate Attack and bodies that can deal damage repeatedly.",
+    "timing": "Check the remaining damage before reserving board slots for a portal that is still locked.",
+    "builds": [
+      "Demons · Self-damage / 恶魔自伤",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Madam Goya": {
+    "opening": "Ask which non-Golden minion completes your partner’s pair or activates a key effect.",
+    "timing": "Compare the two-Gold Pass with what the same Gold buys on your side.",
+    "builds": [
+      "Murlocs · Hand scaling / 手牌鱼人",
+      "Menagerie · End of turn / 多面乐师混合流"
+    ]
+  },
+  "Maiev Shadowsong": {
+    "opening": "Lock a high-value future purchase while your current board is stable.",
+    "timing": "Allow for two turns of delay and one occupied hand slot. Buy urgent defense directly.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Murlocs · Hand scaling / 手牌鱼人"
+    ]
+  },
+  "Malygos": {
+    "opening": "Replace weak offers after identifying useful alternatives at their tier.",
+    "timing": "Use the second replacement only if the first result is still expendable.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Menagerie · End of turn / 多面乐师混合流"
+    ]
+  },
+  "Marin the Manager": {
+    "opening": "Keep enough Gold on turn five to inspect the Lesser Trinket options before leveling.",
+    "timing": "Favor a reward your current board can use if the next opponent threatens heavy damage.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Mechs · Shield resets / 偏折圣盾"
+    ]
+  },
+  "Master Nguyen": {
+    "opening": "Choose the power after checking the shop, board and remaining Gold.",
+    "timing": "Use a temporary opportunity this turn. Tomorrow’s choices may not repeat it.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Murlocs · Hand scaling / 手牌鱼人"
+    ]
+  },
+  "Millhouse Manastorm": {
+    "opening": "Take useful two-Gold purchases from the opening shop. Each refresh costs another recruit.",
+    "timing": "Price the extra upgrade Gold before committing to a long cycle.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Millificent Manastorm": {
+    "opening": "Reach Tier 4 with a Mech worth keeping and one Gold for a Discover.",
+    "timing": "Play Junk Jouster before attaching the chosen Mech if you can afford both.",
+    "builds": [
+      "Magnetic · Value / 机械磁力",
+      "Mechs · Shield resets / 偏折圣盾"
+    ]
+  },
+  "Mister Clocksworth": {
+    "opening": "Collect useful pairs to release board space and earn Coins.",
+    "timing": "Plan your direction from ordinary shops because the Golden pair will not provide a Triple Reward.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Murlocs · Hand scaling / 手牌鱼人"
+    ]
+  },
+  "Morchie": {
+    "opening": "Build a stable board through turn four and leave room for the Minor Timewarp.",
+    "timing": "Choose a payoff with immediate targets before rebuilding around a speculative offer.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Quilboar · Rally / 野猪人集结"
+    ]
+  },
+  "Mr. Bigglesworth": {
+    "opening": "Keep enough Health to reach the first eliminations.",
+    "timing": "When a hero falls, compare enchanted combat stats with the support your board lacks.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Undead · Attack waves / 亡灵攻击流"
+    ]
+  },
+  "Murloc Holmes": {
+    "opening": "Remember the last visible board and use tribe clues when choosing between the two minions.",
+    "timing": "Only include the Tavern Coin in your budget after a correct guess.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Murozond, Unbounded": {
+    "opening": "Aim to enter turn eight with space and several useful directions.",
+    "timing": "Inspect the Major Timewarp before selling your current source of combat strength.",
+    "builds": [
+      "Elementals · Tavern scaling / 元素酒馆成长",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Mutanus the Devourer": {
+    "opening": "Build stats on a temporary body and narrow the possible recipients before selling it.",
+    "timing": "Remove expendable targets first when a shielded attacker needs the transfer.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Mechs · Shield resets / 偏折圣盾"
+    ]
+  },
+  "N'Zoth": {
+    "opening": "Keep the Fish alive until important Deathrattles have resolved.",
+    "timing": "Check summon space before letting the Fish die and avoid an exposed cleave neighbor.",
+    "builds": [
+      "Beasts · Goldrinn / 白狼鹦鹉",
+      "Undead · Attack waves / 亡灵攻击流"
+    ]
+  },
+  "Nightmare Lord Xavius": {
+    "opening": "Check the fourth-turn Dark Gift before committing your Gold.",
+    "timing": "Value a gift that improves an existing fighter when the Discover offers no clear direction.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Nozdormu": {
+    "opening": "Inspect the opening shop before spending the free refresh.",
+    "timing": "Buy a necessary piece first or hold the refresh for after an upgrade.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Onyxia": {
+    "opening": "Build a first wave that can supply four deaths.",
+    "timing": "Count whether another Whelp will occupy space intended for a larger summon.",
+    "builds": [
+      "Undead · Attack waves / 亡灵攻击流",
+      "Beasts · Summons / 野兽召唤"
+    ]
+  },
+  "Overlord Saurfang": {
+    "opening": "Track the third purchase before choosing the biggest available Tavern body.",
+    "timing": "Inspect updated stats after the threshold and preserve a slot for a stronger replacement.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Menagerie · End of turn / 多面乐师混合流"
+    ]
+  },
+  "Ozumat": {
+    "opening": "Use token sales to grow the Tentacle and create space for it in combat.",
+    "timing": "Plan for its Taunt before relying on another summon to fill the first vacancy.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Beasts · Summons / 野兽召唤"
+    ]
+  },
+  "Patches the Pirate": {
+    "opening": "Buy a useful Pirate before paying for the random one.",
+    "timing": "Check the discounted cost after each purchase. Stop when another Pirate cannot improve the board.",
+    "builds": [
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Patchwerk": {
+    "opening": "Spend part of the extra Health on an earlier upgrade when the next tier has several hits.",
+    "timing": "Set a stopping point for leveling so the extra Health buys a working board.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Professor Putricide": {
+    "opening": "Craft around a specific need such as more deaths or a durable Undead.",
+    "timing": "You have three creations. Check the available board space before spending the next charge.",
+    "builds": [
+      "Undead · Attack waves / 亡灵攻击流",
+      "Undead · Overflow / 亡灵溢出"
+    ]
+  },
+  "Pyramad": {
+    "opening": "Buy unwanted targets you already need before stealing a random remaining minion.",
+    "timing": "Prefer a shop where multiple possible steals make good use of doubled Health.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Quilboar · Rally / 野猪人集结"
+    ]
+  },
+  "Queen Azshara": {
+    "opening": "Choose early Attack buffs that bring the board close to 30 total Attack.",
+    "timing": "Check the actual total before selling attackers. Reassess the Naga offers after unlocking.",
+    "builds": [
+      "Undead · Attack waves / 亡灵攻击流",
+      "Menagerie · End of turn / 多面乐师混合流"
+    ]
+  },
+  "Queen Wagtoggle": {
+    "opening": "Buy different minion types with useful combat keywords.",
+    "timing": "Watch the ten-Gold threshold. A duplicate type introduces competition for the same buff.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流"
+    ]
+  },
+  "Ragnaros the Firelord": {
+    "opening": "Count inexpensive useful cards toward the twelfth buy.",
+    "timing": "Check the remaining purchases before spending Gold on a refresh that delays Sulfuras.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Rakanishu": {
+    "opening": "Save stat spells for durable recipients and check the next third-turn improvement.",
+    "timing": "Apply an urgent spell now if waiting for the improvement would cost a fight.",
+    "builds": [
+      "Elementals · Tavern scaling / 元素酒馆成长",
+      "Dragons · Combat buffs / 巨龙战斗成长"
+    ]
+  },
+  "Reno Jackson": {
+    "opening": "Look for an early scalable target such as Nether Drake or Goldrinn.",
+    "timing": "Estimate the number of triggers left before holding out for a higher-tier Golden target.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Beasts · Goldrinn / 白狼鹦鹉"
+    ]
+  },
+  "Rock Master Voone": {
+    "opening": "Put a valuable card at the left of your hand before the third turn ends.",
+    "timing": "Check the hand again after cycling. A plain copy will not retain hand buffs.",
+    "builds": [
+      "Murlocs · Hand scaling / 手牌鱼人",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Rokara": {
+    "opening": "Lead with an attacker likely to secure a kill and survive behind a shield.",
+    "timing": "Check whether a cleave attacker can reach multiple low-Health targets.",
+    "builds": [
+      "Mechs · Shield resets / 偏折圣盾",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Scabbs Cutterbutter": {
+    "opening": "Scout the next opponent’s tribe and board before paying for the Discover.",
+    "timing": "Choose a useful plain effect. Large enemy enchantments will not transfer.",
+    "builds": [
+      "Murlocs · Hand scaling / 手牌鱼人",
+      "Menagerie · End of turn / 多面乐师混合流"
+    ]
+  },
+  "Shudderwock": {
+    "opening": "Keep a reusable Battlecry such as Primalfin Lookout through turn three.",
+    "timing": "Check its condition and hand space before triggering it and before selling the source.",
+    "builds": [
+      "Murlocs · Hand scaling / 手牌鱼人",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Silas Darkmoon": {
+    "opening": "Count Tickets and plan which tier you want when completing the set.",
+    "timing": "Price an upgrade before the third Ticket if your board can survive it.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Murlocs · Hand scaling / 手牌鱼人"
+    ]
+  },
+  "Sindragosa": {
+    "opening": "Use two-Gold purchases to clear weak offers while taking strong ones.",
+    "timing": "Check the frozen remainder before ending the turn. The smaller shop makes every slot valuable.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Sir Finley Mrrgglton": {
+    "opening": "Choose a power with a workable first purchase and a clear next turn.",
+    "timing": "Compare costs and available types before committing to a tribe-specific power.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Elementals · Ballers / 卖球元素"
+    ]
+  },
+  "Sire Denathrius": {
+    "opening": "Compare each Quest requirement with the actions your shop already supports.",
+    "timing": "Estimate the earliest completion turn. A late reward may arrive after the decisive fight.",
+    "builds": [
+      "Undead · Attack waves / 亡灵攻击流",
+      "Elementals · Ballers / 卖球元素"
+    ]
+  },
+  "Skycap'n Kragg": {
+    "opening": "Save the once-only Gold for a turn where it funds an upgrade and a useful purchase.",
+    "timing": "Spend it early if the extra recruit prevents a dangerous loss.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Snake Eyes": {
+    "opening": "Roll before planning optional purchases. Budget the one-Gold cost first.",
+    "timing": "A large roll also means a longer cooldown. Spend the windfall on lasting value.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Sneed": {
+    "opening": "Keep a strong minion in hand and make Shredder an early trade.",
+    "timing": "Check which other cards could be summoned instead before ending the turn.",
+    "builds": [
+      "Murlocs · Hand scaling / 手牌鱼人",
+      "Undead · Attack waves / 亡灵攻击流"
+    ]
+  },
+  "Sylvanas Windrunner": {
+    "opening": "Check last combat’s deaths for a useful Battlecry, Deathrattle or missing pair.",
+    "timing": "Do not value a plain copy by the size of the buffed original.",
+    "builds": [
+      "Beasts · Goldrinn / 白狼鹦鹉",
+      "Undead · Attack waves / 亡灵攻击流"
+    ]
+  },
+  "Tae'thelan Bloodwatcher": {
+    "opening": "Track purchased spells and aim to make an expensive useful spell free.",
+    "timing": "Check the displayed countdown before buying a cheap spell that would use the discount.",
+    "builds": [
+      "Elementals · Tavern scaling / 元素酒馆成长",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Tamsin Roame": {
+    "opening": "Identify the lowest-Attack minion and give it enough Health to share valuable stats.",
+    "timing": "Avoid ties and position the intended donor to die while recipients are alive.",
+    "builds": [
+      "Undead · Attack waves / 亡灵攻击流",
+      "Menagerie · End of turn / 多面乐师混合流"
+    ]
+  },
+  "Tavish Stormpike": {
+    "opening": "Remove a large expendable shop minion after buying anything essential.",
+    "timing": "Arrange an early vacancy and check for summons competing for that timing.",
+    "builds": [
+      "Beasts · Summons / 野兽召唤",
+      "Undead · Attack waves / 亡灵攻击流"
+    ]
+  },
+  "Teron Gorefiend": {
+    "opening": "Destroy a useful Deathrattle such as Goldrinn to trigger it before normal attacks.",
+    "timing": "Check which summon fills the vacancy before relying on an immediate return.",
+    "builds": [
+      "Beasts · Goldrinn / 白狼鹦鹉",
+      "Undead · Overflow / 亡灵溢出"
+    ]
+  },
+  "Tess Greymane": {
+    "opening": "Recall the last opponent’s key pieces and reserve purchase Gold before refreshing.",
+    "timing": "Target pairs or effects you can use without the opponent’s buffs.",
+    "builds": [
+      "Mechs · Shield resets / 偏折圣盾",
+      "Murlocs · Hand scaling / 手牌鱼人"
+    ]
+  },
+  "The Curator": {
+    "opening": "Use the Amalgam to receive multiple types of buffs while keeping its Venomous trade available.",
+    "timing": "Break a Divine Shield before committing the Amalgam against a large target.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Mechs · Shield resets / 偏折圣盾"
+    ]
+  },
+  "The Great Akazamzarak": {
+    "opening": "Choose a Secret after scouting the next opponent’s opening attack.",
+    "timing": "Account for any summoned bodies before relying on a specific Deathrattle slot.",
+    "builds": [
+      "Beasts · Summons / 野兽召唤",
+      "Mechs · Shield resets / 偏折圣盾"
+    ]
+  },
+  "The Jailer": {
+    "opening": "Feed an expendable Undead to the power after Tier 2.",
+    "timing": "Do not sacrifice your only permanent Attack source for a random replacement.",
+    "builds": [
+      "Undead · Attack waves / 亡灵攻击流",
+      "Undead · Overflow / 亡灵溢出"
+    ]
+  },
+  "The Lich King": {
+    "opening": "Give Reborn to an early Deathrattle such as Plaguerunner.",
+    "timing": "Check for competing summons. A full board can waste the returning body.",
+    "builds": [
+      "Beasts · Goldrinn / 白狼鹦鹉",
+      "Undead · Attack waves / 亡灵攻击流"
+    ]
+  },
+  "The Nameless One": {
+    "opening": "Discuss the partner’s power before allocating shared resources.",
+    "timing": "Coordinate who buys each piece when both powers reward the same type.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Murlocs · Hand scaling / 手牌鱼人"
+    ]
+  },
+  "The Rat King": {
+    "opening": "Check the offered type before reserving two Gold for the Discover.",
+    "timing": "Skip an unhelpful rotation instead of pivoting for one discounted card.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Murlocs · Hand scaling / 手牌鱼人"
+    ]
+  },
+  "Thorim, Stormlord": {
+    "opening": "Pick a Tier 7 reward that has an affordable path through the early turns.",
+    "timing": "Track spending toward 60 and keep space for the unlock. Avoid forcing the final board early.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Beasts · Goldrinn / 白狼鹦鹉"
+    ]
+  },
+  "Tickatus": {
+    "opening": "Check the fourth-turn Prize before committing to a level or a refresh.",
+    "timing": "Compare immediate tempo with how many turns remain for a delayed payout.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Time Twister Chromie": {
+    "opening": "Buy any essential minion before converting the shop into spells.",
+    "timing": "Keep Gold for the spells themselves and check that you have useful cast triggers.",
+    "builds": [
+      "Elementals · Tavern scaling / 元素酒馆成长",
+      "Pirates · Bounties / 悬赏海盗"
+    ]
+  },
+  "Trade Prince Gallywix": {
+    "opening": "Cycle tokens while counting next turn’s bonus Gold separately.",
+    "timing": "Finish this turn with a fighting board. The delayed income cannot fund another purchase now.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Murlocs · Hand scaling / 手牌鱼人"
+    ]
+  },
+  "Tras'tath, Soul Parasite": {
+    "opening": "Choose a Tier 5 reward with a useful Dark Gift even if your direction changes.",
+    "timing": "On turn seven inspect the unlock before selling an established fighter.",
+    "builds": [
+      "Menagerie · End of turn / 多面乐师混合流",
+      "Dragons · End of turn / 虚空幼龙"
+    ]
+  },
+  "Vanessa the Ringleader": {
+    "opening": "Choose a target tier before buying. Three minion purchases bring the Discover to Tier 4.",
+    "timing": "Reserve two Gold and check the power before a fourth purchase moves past the target.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Murlocs · Hand scaling / 手牌鱼人"
+    ]
+  },
+  "Vanndar Stormpike": {
+    "opening": "Give a high-impact minion the most Health before turn seven.",
+    "timing": "Let a disposable attacker open a slot. Check for a Health tie before ending recruitment.",
+    "builds": [
+      "Quilboar · Rally / 野猪人集结",
+      "Mechs · Shield resets / 偏折圣盾"
+    ]
+  },
+  "Varden Dawngrasp": {
+    "opening": "Inspect the highest-tier offer after every refresh and price both copies together.",
+    "timing": "Keep a frozen pair only if buying it leaves enough tempo to reach the next shop.",
+    "builds": [
+      "Elementals · Ballers / 卖球元素",
+      "Dragons · End of turn / 虚空幼龙"
+    ]
+  },
+  "Vol'jin": {
+    "opening": "Pair your highest-Attack minion with a cleave or shield attacker.",
+    "timing": "Check the next fight’s targets and remember the extra Attack expires.",
+    "builds": [
+      "Pirates · Bounties / 悬赏海盗",
+      "Mechs · Shield resets / 偏折圣盾"
+    ]
+  },
+  "Xyrella": {
+    "opening": "Take a valuable Battlecry for two Gold when the original body is unimportant.",
+    "timing": "Compare the fixed 2/2 with the stats you would lose on a large target.",
+    "builds": [
+      "Murlocs · Hand scaling / 手牌鱼人",
+      "Elementals · Tavern scaling / 元素酒馆成长"
+    ]
+  },
+  "Y'Shaarj": {
+    "opening": "Plan to use the power after an upgrade when you can spare two Gold.",
+    "timing": "Leave room for both the combat summon and the card you receive.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Menagerie · End of turn / 多面乐师混合流"
+    ]
+  },
+  "Yogg-Saron, Hope's End": {
+    "opening": "From turn three, inspect the random spell’s result before choosing a shop line.",
+    "timing": "Do not reserve a purchase that needs a particular random cast to work.",
+    "builds": [
+      "Elementals · Tavern scaling / 元素酒馆成长",
+      "Dragons · Combat buffs / 巨龙战斗成长"
+    ]
+  },
+  "Ysera": {
+    "opening": "Use the extra Dragon offer to find a keeper before spending heavily on refreshes.",
+    "timing": "Choose combat retention or end-of-turn scaling based on the support actually offered.",
+    "builds": [
+      "Dragons · Combat buffs / 巨龙战斗成长",
+      "Dragons · End of turn / 虚空幼龙"
+    ]
+  },
+  "Zephrys, the Great": {
+    "opening": "Build a valuable pair and reserve three Gold for the missing copy.",
+    "timing": "If safe, upgrade before playing the Golden minion. Check which other pairs could interfere.",
+    "builds": [
+      "Murlocs · Hand scaling / 手牌鱼人",
+      "Dragons · End of turn / 虚空幼龙"
+    ]
+  },
+  "Zerek, Master Cloner": {
+    "opening": "Copy a proven scaling minion while enough turns remain for two copies to contribute.",
+    "timing": "Make board space first and check whether duplicating a large attacker saves more Health now.",
+    "builds": [
+      "Dragons · End of turn / 虚空幼龙",
+      "Quilboar · Rally / 野猪人集结"
+    ]
+  }
+}

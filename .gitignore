@@ -1,0 +1,11 @@
+.DS_Store
+*.app/
+Tavern-Lab-Windows.zip
+__pycache__/
+*.pyc
+
+# Local artwork caches. The app currently displays card-placeholder.svg.
+/frames/*
+!/frames/.gitkeep
+/illustrations/*
+!/illustrations/.gitkeep
